@@ -1,0 +1,1 @@
+Chép các ảnh cưới (hero.jpg, co-dau.jpg, chu-re.jpg, album-1..7.jpg, thank-you.jpg, qr-co-dau.jpg, qr-chu-re.jpg, og.jpg) vào thư mục này. Xem chi tiết trong HUONG-DAN.md.

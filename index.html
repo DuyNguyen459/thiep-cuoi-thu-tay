@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Cánh Thư Báo Hỷ — Thanh Thuý &amp; Minh Vít · 16.12.2026</title>
+  <meta name="description" content="Một cánh thư tay trân trọng kính mời Quý khách đến chung vui Lễ Vu Quy của Thanh Thuý &amp; Minh Vít — Thứ Tư, 16.12.2026." />
+  <meta name="theme-color" content="#FBF8F3" />
+
+  <!-- Open Graph khi gửi link qua Zalo / Messenger / Facebook -->
+  <meta property="og:title" content="Thư Mời Cưới — Thanh Thuý &amp; Minh Vít (16.12.2026)" />
+  <meta property="og:description" content="Thứ Tư, 16 tháng 12 năm 2026 · Tư Gia Nhà Gái — Thôn 9, xã Chư Krey, Gia Lai" />
+  <meta property="og:image" content="images/og.jpg" />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts — Phương án C: Dancing Script + Fraunces + Lora (đầy đủ tiếng Việt) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&amp;family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400..600&amp;family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap&amp;subset=vietnamese" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+
+  <!-- ============ BỘ LỌC VÂN GIẤY & HỌA TIẾT HOA LÁ MÀU NƯỚC (SVG SPRITE) ============ -->
+  <svg class="svg-defs" aria-hidden="true" width="0" height="0">
+    <defs>
+      <!-- Bộ lọc loang màu nước mềm tự nhiên -->
+      <filter id="wc-soft" x="-15%" y="-15%" width="130%" height="130%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="7" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="4.5" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+
+      <!-- Gradient màu nước Hồng phấn, Xanh xô thơm & Vàng sáp -->
+      <radialGradient id="grad-blush" cx="42%" cy="38%" r="62%">
+        <stop offset="0%" stop-color="#F6E8E2" stop-opacity="0.95" />
+        <stop offset="58%" stop-color="#E8D3CB" stop-opacity="0.82" />
+        <stop offset="100%" stop-color="#D7B4A7" stop-opacity="0.55" />
+      </radialGradient>
+      <radialGradient id="grad-blush-deep" cx="50%" cy="45%" r="55%">
+        <stop offset="0%" stop-color="#DFB8AA" stop-opacity="0.9" />
+        <stop offset="100%" stop-color="#C59282" stop-opacity="0.65" />
+      </radialGradient>
+      <linearGradient id="grad-sage" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#B6C8B1" stop-opacity="0.88" />
+        <stop offset="60%" stop-color="#8FA58A" stop-opacity="0.82" />
+        <stop offset="100%" stop-color="#6D8669" stop-opacity="0.68" />
+      </linearGradient>
+      <linearGradient id="grad-sage-light" x1="0%" y1="100%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#9EB399" stop-opacity="0.55" />
+        <stop offset="100%" stop-color="#CFDACA" stop-opacity="0.8" />
+      </linearGradient>
+      <radialGradient id="grad-wax" cx="35%" cy="30%" r="70%">
+        <stop offset="0%" stop-color="#E5C992" />
+        <stop offset="48%" stop-color="#C9A46B" />
+        <stop offset="85%" stop-color="#A88248" />
+        <stop offset="100%" stop-color="#8A6733" />
+      </radialGradient>
+
+      <!-- Cụm hoa hồng phấn & lá khuynh diệp màu nước ở góc thư -->
+      <symbol id="botanical-corner" viewBox="0 0 240 200">
+        <g filter="url(#wc-soft)">
+          <!-- Mảng loang nền màu nước -->
+          <ellipse cx="76" cy="74" rx="64" ry="46" fill="#E8D3CB" opacity="0.26" />
+          <ellipse cx="122" cy="96" rx="58" ry="38" fill="#8FA58A" opacity="0.18" />
+          <!-- Nhánh khuynh diệp vươn ngang -->
+          <path d="M12,155 C45,112 96,68 195,28" fill="none" stroke="#6E8469" stroke-width="1.4" stroke-linecap="round" opacity="0.7" />
+          <path d="M22,175 C52,135 88,112 156,95" fill="none" stroke="#C9A46B" stroke-width="1.1" stroke-linecap="round" opacity="0.65" />
+          <!-- Lá xô thơm (sage eucalyptus) -->
+          <ellipse cx="125" cy="52" rx="22" ry="11" transform="rotate(-28 125 52)" fill="url(#grad-sage)" />
+          <ellipse cx="162" cy="37" rx="18" ry="9" transform="rotate(-20 162 37)" fill="url(#grad-sage-light)" />
+          <ellipse cx="192" cy="27" rx="13" ry="6.5" transform="rotate(-14 192 27)" fill="url(#grad-sage)" />
+          <ellipse cx="95" cy="84" rx="24" ry="12" transform="rotate(24 95 84)" fill="url(#grad-sage-light)" />
+          <ellipse cx="48" cy="126" rx="23" ry="11.5" transform="rotate(-52 48 126)" fill="url(#grad-sage)" />
+          <ellipse cx="32" cy="156" rx="18" ry="9.5" transform="rotate(-64 32 156)" fill="url(#grad-sage-light)" />
+          <ellipse cx="126" cy="104" rx="19" ry="9.5" transform="rotate(14 126 104)" fill="url(#grad-sage)" />
+          <!-- Bông hồng phấn màu nước chính -->
+          <g transform="translate(74, 72)">
+            <circle cx="-6" cy="-4" r="22" fill="url(#grad-blush)" />
+            <ellipse cx="10" cy="-2" rx="20" ry="16" transform="rotate(25 10 -2)" fill="url(#grad-blush)" />
+            <ellipse cx="-2" cy="10" rx="21" ry="15" transform="rotate(-18 -2 10)" fill="url(#grad-blush)" />
+            <circle cx="1" cy="1" r="13" fill="url(#grad-blush-deep)" />
+            <path d="M-7,-2 C-2,-9 8,-7 9,1 C10,8 0,11 -6,6 C-10,2 -6,-5 1,-4" fill="none" stroke="#FBF8F3" stroke-width="1.3" stroke-linecap="round" opacity="0.85" />
+          </g>
+          <!-- Nụ hồng nhỏ điểm xuyết -->
+          <g transform="translate(148, 68) rotate(18)">
+            <ellipse cx="0" cy="0" rx="11" ry="8.5" fill="url(#grad-blush)" />
+            <circle cx="-1" cy="0" r="6" fill="url(#grad-blush-deep)" />
+          </g>
+          <g transform="translate(68, 128) rotate(-25)">
+            <ellipse cx="0" cy="0" rx="12" ry="9" fill="url(#grad-blush)" />
+            <circle cx="1" cy="0" r="6.5" fill="url(#grad-blush-deep)" />
+          </g>
+          <!-- Chấm hoa baby trắng & nhụy vàng -->
+          <circle cx="112" cy="32" r="3.5" fill="#FFFDF9" opacity="0.95" />
+          <circle cx="120" cy="26" r="2.5" fill="#C9A46B" opacity="0.7" />
+          <circle cx="164" cy="88" r="3.2" fill="#FFFDF9" opacity="0.95" />
+          <circle cx="172" cy="82" r="2.2" fill="#C9A46B" opacity="0.65" />
+          <circle cx="24" cy="106" r="3" fill="#C9A46B" opacity="0.55" />
+        </g>
+      </symbol>
+
+      <!-- Nhánh hoa lá màu nước ngang trang trí tiêu đề mục -->
+      <symbol id="botanical-sprig" viewBox="0 0 220 44">
+        <g filter="url(#wc-soft)">
+          <path d="M18,24 Q65,16 110,22 T202,20" fill="none" stroke="#C9A46B" stroke-width="1.1" opacity="0.75" />
+          <ellipse cx="64" cy="17" rx="14" ry="6.5" transform="rotate(-18 64 17)" fill="url(#grad-sage)" />
+          <ellipse cx="86" cy="28" rx="13" ry="6" transform="rotate(16 86 28)" fill="url(#grad-sage-light)" />
+          <ellipse cx="134" cy="27" rx="13" ry="6" transform="rotate(-16 134 27)" fill="url(#grad-sage-light)" />
+          <ellipse cx="156" cy="16" rx="14" ry="6.5" transform="rotate(18 156 16)" fill="url(#grad-sage)" />
+          <ellipse cx="42" cy="25" rx="10" ry="4.8" transform="rotate(12 42 25)" fill="url(#grad-sage-light)" />
+          <ellipse cx="178" cy="25" rx="10" ry="4.8" transform="rotate(-12 178 25)" fill="url(#grad-sage-light)" />
+          <!-- Bông hồng nhỏ ở tâm -->
+          <circle cx="110" cy="22" r="11" fill="url(#grad-blush)" />
+          <circle cx="110" cy="22" r="6.2" fill="url(#grad-blush-deep)" />
+          <circle cx="110" cy="22" r="2.2" fill="#FBF8F3" />
+          <circle cx="95" cy="14" r="2.4" fill="#C9A46B" opacity="0.7" />
+          <circle cx="125" cy="14" r="2.4" fill="#C9A46B" opacity="0.7" />
+        </g>
+      </symbol>
+
+      <!-- Họa tiết lót trong phong bì (Watercolor Botanical Pattern) -->
+      <pattern id="liner-pattern" width="120" height="120" patternUnits="userSpaceOnUse">
+        <rect width="120" height="120" fill="#F6EFE7" />
+        <g opacity="0.82">
+          <path d="M18,98 C38,72 68,46 102,22" fill="none" stroke="#8FA58A" stroke-width="1.1" />
+          <ellipse cx="44" cy="68" rx="14" ry="6.5" transform="rotate(-32 44 68)" fill="#9EB399" opacity="0.65" />
+          <ellipse cx="78" cy="40" rx="13" ry="6" transform="rotate(-24 78 40)" fill="#8FA58A" opacity="0.6" />
+          <ellipse cx="64" cy="64" rx="12" ry="5.5" transform="rotate(22 64 64)" fill="#B8C9B3" opacity="0.7" />
+          <circle cx="58" cy="52" r="11" fill="#E8D3CB" opacity="0.85" />
+          <circle cx="58" cy="52" r="5.5" fill="#D2A799" opacity="0.7" />
+          <circle cx="24" cy="30" r="7" fill="#E8D3CB" opacity="0.65" />
+          <circle cx="96" cy="88" r="8.5" fill="#E8D3CB" opacity="0.7" />
+          <ellipse cx="86" cy="96" rx="10" ry="4.8" transform="rotate(-28 86 96)" fill="#8FA58A" opacity="0.5" />
+          <circle cx="92" cy="28" r="2" fill="#C9A46B" opacity="0.6" />
+          <circle cx="32" cy="92" r="2" fill="#C9A46B" opacity="0.6" />
+        </g>
+      </pattern>
+    </defs>
+  </svg>
+
+  <!-- Hiệu ứng cánh hoa hồng phấn & lá xô thơm màu nước rơi nhẹ -->
+  <canvas id="petals" aria-hidden="true"></canvas>
+
+  <!-- ============ 0. MÀN MỞ THIỆP (PHONG BÌ GIẤY VÂN & SÁP NIÊM PHONG CHỮ HỶ) ============ -->
+  <div id="gate" class="gate" aria-modal="true" role="dialog" aria-label="Phong bì thiệp mời cưới">
+    <svg class="gate__botanical gate__botanical--tl" aria-hidden="true"><use href="#botanical-corner" /></svg>
+    <svg class="gate__botanical gate__botanical--br" aria-hidden="true"><use href="#botanical-corner" /></svg>
+
+    <div class="gate__inner">
+      <p class="gate__eyebrow">Cánh Thư Báo Hỷ · 16.12.2026</p>
+      <p class="gate__to">Thân mời: <span class="script" id="guestGate">Quý khách</span></p>
+
+      <!-- Phong bì 3D có lót hoa màu nước + lá thư trượt ra -->
+      <div class="envelope-stage">
+        <div class="envelope" id="envelope">
+          <!-- Mặt lưng & lót trong hoa màu nước -->
+          <div class="envelope__back">
+            <svg class="envelope__liner-svg" viewBox="0 0 360 250" preserveAspectRatio="none" aria-hidden="true">
+              <rect width="360" height="250" fill="url(#liner-pattern)" />
+            </svg>
+          </div>
+
+          <!-- Lá thư tay bên trong trượt lên khi mở nắp -->
+          <div class="envelope__letter" id="envLetter">
+            <div class="env-letter__border">
+              <span class="env-letter__stamp">囍</span>
+              <p class="env-letter__small">Thân gửi người thương quý</p>
+              <p class="env-letter__guest" id="guestLetter">Quý khách</p>
+              <h1 class="env-letter__names script">Thanh Thuý <span>&amp;</span> Minh Vít</h1>
+              <svg class="env-letter__sprig" aria-hidden="true"><use href="#botanical-sprig" /></svg>
+              <p class="env-letter__date">Thứ Tư · 16 . 12 . 2026</p>
+            </div>
+          </div>
+
+          <!-- Túi giấy gấp mặt trước -->
+          <div class="envelope__pocket"></div>
+
+          <!-- Dây ruy-băng mảnh buộc ngang phong bì -->
+          <div class="envelope__ribbon" aria-hidden="true"></div>
+
+          <!-- Nắp phong bì tam giác lật 3D (mặt trong có hoa màu nước) -->
+          <div class="envelope__flap">
+            <div class="envelope__flap-outer"></div>
+            <div class="envelope__flap-inner">
+              <svg viewBox="0 0 360 150" preserveAspectRatio="none" aria-hidden="true">
+                <polygon points="0,0 360,0 180,142" fill="url(#liner-pattern)" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Con dấu sáp niêm phong chữ Hỷ (tách vỡ khi chạm) -->
+          <button class="wax-seal" id="openBtn" type="button" aria-label="Chạm vào sáp niêm phong để mở thư">
+            <span class="wax-seal__half wax-seal__half--left" aria-hidden="true">
+              <span class="wax-seal__rim"></span>
+              <span class="wax-seal__hy">囍</span>
+            </span>
+            <span class="wax-seal__half wax-seal__half--right" aria-hidden="true">
+              <span class="wax-seal__rim"></span>
+              <span class="wax-seal__hy">囍</span>
+            </span>
+            <span class="wax-seal__pulse" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <p class="gate__hint">
+        <span class="gate__hint-dot"></span>
+        Chạm vào con dấu sáp chữ Hỷ để mở thư
+      </p>
+    </div>
+  </div>
+
+  <!-- ============ BỨC THƯ TAY CHÍNH (ARTISANAL WEDDING LETTER) ============ -->
+  <main class="letter-suite" id="letterMain">
+
+    <!-- Nút bật/tắt cánh hoa rơi góc trên -->
+    <button class="petal-toggle" id="petalToggle" type="button" title="Bật/tắt hiệu ứng cánh hoa rơi" aria-label="Bật hoặc tắt cánh hoa rơi" hidden>
+      <span>✿</span>
+    </button>
+
+    <!-- ============ 1. TRANG ĐẦU LÁ THƯ (HERO) ============ -->
+    <header class="paper-sheet hero-sheet" id="top">
+      <svg class="sheet-floral sheet-floral--tl" aria-hidden="true"><use href="#botanical-corner" /></svg>
+      <svg class="sheet-floral sheet-floral--tr" aria-hidden="true"><use href="#botanical-corner" /></svg>
+
+      <!-- Tem bưu chính & dấu mộc đầu thư -->
+      <div class="postmark-bar">
+        <div class="postmark-stamp">
+          <span class="postmark-stamp__top">VIETNAM · LOVE POST</span>
+          <strong>16·12</strong>
+          <span class="postmark-stamp__bot">2026 · GIA LAI</span>
+        </div>
+        <div class="postmark-cancel" aria-hidden="true">
+          <span class="postmark-circle">CHƯ KREY · 16.12.2026</span>
+          <svg viewBox="0 0 90 24" class="postmark-waves">
+            <path d="M2,6 Q12,1 22,6 T42,6 T62,6 T88,6 M2,12 Q12,7 22,12 T42,12 T62,12 T88,12 M2,18 Q12,13 22,18 T42,18 T62,18 T88,18" fill="none" stroke="currentColor" stroke-width="1.2" />
+          </svg>
+        </div>
+      </div>
+
+      <p class="hero__eyebrow">Bức Thư Ngày Chung Đôi</p>
+
+      <!-- Khung ảnh chính vòm giấy mỹ thuật đính 4 góc kẹp ảnh vàng -->
+      <div class="hero-arch-wrap">
+        <span class="photo-corner pc--tl" aria-hidden="true"></span>
+        <span class="photo-corner pc--tr" aria-hidden="true"></span>
+        <span class="photo-corner pc--bl" aria-hidden="true"></span>
+        <span class="photo-corner pc--br" aria-hidden="true"></span>
+
+        <div class="hero-arch">
+          <div class="photo hero__photo" data-src="images/hero.jpg" data-label="Ảnh chính ngoài vườn thông (images/hero.jpg · tỉ lệ dọc 3:4 hoặc 9:16)"></div>
+          <div class="hero__veil"></div>
+          <div class="hero__overlay">
+            <div class="hero__hy">囍</div>
+            <p class="hero__quote-top script">Love never fails</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tên cô dâu chú rể hiệu ứng viết tay -->
+      <div class="hero__title-block">
+        <h1 class="hero__names">
+          <span class="script write-reveal">Thanh Thuý</span>
+          <span class="hero__amp">&amp;</span>
+          <span class="script write-reveal write-delay">Minh Vít</span>
+        </h1>
+        <svg class="section-sprig" aria-hidden="true"><use href="#botanical-sprig" /></svg>
+        <div class="hero__date-pill">
+          <span>THỨ TƯ</span>
+          <i>·</i>
+          <strong>16 . 12 . 2026</strong>
+          <i>·</i>
+          <span>GIA LAI</span>
+        </div>
+        <p class="hero__poem">“Giữa muôn vàn cánh thư đi qua năm tháng, đẹp nhất là cánh thư báo ngày chúng mình về chung một nhà.”</p>
+      </div>
+
+      <a href="#info" class="scroll-quill" aria-label="Lật đọc tiếp bức thư">
+        <span class="scroll-quill__txt">Mở đọc lá thư</span>
+        <span class="scroll-quill__arrow">↓</span>
+      </a>
+    </header>
+
+    <div class="deckle-divider" aria-hidden="true"></div>
+
+    <!-- ============ 2. LỜI THƯ NGỎ & THÔNG TIN LỄ VU QUY ============ -->
+    <section id="info" class="paper-sheet section">
+      <svg class="sheet-floral sheet-floral--br" aria-hidden="true"><use href="#botanical-corner" /></svg>
+
+      <!-- Đoạn mở đầu bức thư tay trên giấy kẻ mờ -->
+      <div class="handwritten-note reveal">
+        <p class="handwritten-note__salute">Thân gửi <span class="script" id="guestSalute">Quý khách</span> thương mến,</p>
+        <p class="handwritten-note__body">
+          Bằng tất cả sự trân trọng và niềm hạnh phúc lấp lánh trong tim, chúng mình viết cánh thư nhỏ này để báo một tin thật vui. Hành trình yêu thương của Thanh Thuý và Minh Vít nay đã đơm hoa kết trái bằng một lễ cưới ấm cúng bên hai gia đình và những người thương quý nhất.
+        </p>
+      </div>
+
+      <div class="section__head reveal">
+        <p class="section__kicker">TRÂN TRỌNG BÁO TIN</p>
+        <h2>Hai Bên Gia Đình</h2>
+        <svg class="section-sprig" aria-hidden="true"><use href="#botanical-sprig" /></svg>
+      </div>
+
+      <!-- Hai thẻ gia đình giấy vân màu nước trượt vào từ 2 bên -->
+      <div class="families">
+        <article class="family-sheet family-sheet--blush reveal from-left">
+          <span class="family-sheet__tag">Nhà Gái</span>
+          <p class="family-sheet__role">Ông Bà</p>
+          <p class="family-sheet__parent">Nguyễn Đức Thắng</p>
+          <p class="family-sheet__parent">Phan Thị Mười</p>
+          <span class="family-sheet__line"></span>
+          <p class="family-sheet__addr">Thôn 9, xã Chư Krey, Gia Lai</p>
+        </article>
+
+        <div class="families__emblem reveal" aria-hidden="true"><span>囍</span></div>
+
+        <article class="family-sheet family-sheet--sage reveal from-right">
+          <span class="family-sheet__tag">Nhà Trai</span>
+          <p class="family-sheet__role">Ông Bà</p>
+          <p class="family-sheet__parent">Nguyễn Minh Vương</p>
+          <p class="family-sheet__parent">Phạm Thị Lan</p>
+          <span class="family-sheet__line"></span>
+          <p class="family-sheet__addr">Thôn Tuyết Diêm, xã Vạn Tường, Quảng Ngãi</p>
+        </article>
+      </div>
+
+      <!-- Chân dung Cô dâu & Chú rể lồng khung bầu dục hoa lá -->
+      <div class="announce reveal">
+        <p class="announce__lead">Trân trọng báo tin <strong>Lễ Vu Quy</strong> của con chúng tôi</p>
+
+        <div class="couple-cameos">
+          <div class="cameo reveal from-left">
+            <div class="cameo__frame">
+              <div class="photo cameo__photo" data-src="images/co-dau.jpg" data-label="Chân dung Cô Dâu (images/co-dau.jpg)"></div>
+            </div>
+            <span class="cameo__role">Cô Dâu · Thứ Nữ</span>
+            <h3 class="cameo__name">Nguyễn Thị Thanh Thuý</h3>
+          </div>
+
+          <div class="cameo__amp script reveal">&amp;</div>
+
+          <div class="cameo reveal from-right">
+            <div class="cameo__frame cameo__frame--sage">
+              <div class="photo cameo__photo" data-src="images/chu-re.jpg" data-label="Chân dung Chú Rể (images/chu-re.jpg)"></div>
+            </div>
+            <span class="cameo__role">Chú Rể · Út Nam</span>
+            <h3 class="cameo__name">Nguyễn Minh Vít</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Khối thời gian Lễ Vu Quy số lớn kiểu cổ điển -->
+      <div class="ceremony-card reveal">
+        <span class="washi-tape washi-tape--sage" aria-hidden="true"></span>
+        <p class="ceremony-card__place">Hôn lễ được cử hành tại <strong>Tư Gia Nhà Gái</strong></p>
+        <p class="ceremony-card__sub">Vào lúc</p>
+        <p class="ceremony-card__time">09:30</p>
+        <div class="ceremony-card__date-row">
+          <span>THỨ TƯ</span>
+          <strong>16</strong>
+          <span>THÁNG 12</span>
+        </div>
+        <p class="ceremony-card__year">2 0 2 6</p>
+        <p class="ceremony-card__lunar">(Tức ngày 8 tháng 11 năm Bính Ngọ)</p>
+      </div>
+    </section>
+
+    <div class="deckle-divider" aria-hidden="true"></div>
+
+    <!-- ============ 3. ALBUM ẢNH (SCRAPBOOK DÁN BĂNG KEO WASHI + MARQUEE) ============ -->
+    <section id="album" class="paper-sheet paper-sheet--tinted section">
+      <svg class="sheet-floral sheet-floral--tl" aria-hidden="true"><use href="#botanical-corner" /></svg>
+
+      <div class="section__head reveal">
+        <p class="section__kicker">NHỮNG KHUNG HÌNH LƯU GIỮ</p>
+        <h2>Kỷ Vật Của Chúng Mình</h2>
+        <svg class="section-sprig" aria-hidden="true"><use href="#botanical-sprig" /></svg>
+        <p class="section__sub">Từng tấm ảnh rửa kẹp vào trang thư · Chạm vào ảnh để xem toàn màn hình</p>
+      </div>
+
+      <!-- Lưới bất đối xứng kiểu Polaroid / ảnh dán băng keo giấy washi -->
+      <div class="scrapbook" id="gallery">
+        <figure class="polaroid polaroid--tall p-tilt-left reveal" data-idx="0">
+          <span class="washi-tape washi-tape--blush" aria-hidden="true"></span>
+          <div class="photo polaroid__img" data-src="images/album-1.jpg" data-label="Album 1 · Khổ dọc (images/album-1.jpg)" data-caption="Khoảnh khắc đầu tiên ánh mắt chạm nhau"></div>
+          <figcaption class="script">Ngày nắng dịu trong vườn</figcaption>
+        </figure>
+
+        <figure class="polaroid p-tilt-right reveal" data-idx="1">
+          <span class="washi-tape washi-tape--sage" aria-hidden="true"></span>
+          <div class="photo polaroid__img" data-src="images/album-2.jpg" data-label="Album 2 (images/album-2.jpg)" data-caption="Nắm tay anh qua từng mùa thương nhớ"></div>
+          <figcaption class="script">Nắm tay nhau thật chặt</figcaption>
+        </figure>
+
+        <figure class="polaroid p-tilt-left reveal" data-idx="2">
+          <span class="washi-tape washi-tape--gold" aria-hidden="true"></span>
+          <div class="photo polaroid__img" data-src="images/album-3.jpg" data-label="Album 3 (images/album-3.jpg)" data-caption="Giữa bình yên, chỉ cần có nhau"></div>
+          <figcaption class="script">Dịu dàng như sương sớm</figcaption>
+        </figure>
+
+        <figure class="polaroid polaroid--wide reveal" data-idx="3">
+          <span class="photo-corner pc--tl" aria-hidden="true"></span>
+          <span class="photo-corner pc--tr" aria-hidden="true"></span>
+          <span class="photo-corner pc--bl" aria-hidden="true"></span>
+          <span class="photo-corner pc--br" aria-hidden="true"></span>
+          <div class="photo polaroid__img" data-src="images/album-4.jpg" data-label="Album 4 · Khổ ngang (images/album-4.jpg)" data-caption="Một lời hẹn ước cho trăm năm phía trước"></div>
+          <figcaption class="script">Lời hẹn ước trăm năm · 16.12.2026</figcaption>
+        </figure>
+
+        <figure class="polaroid p-tilt-right reveal" data-idx="4">
+          <span class="washi-tape washi-tape--blush" aria-hidden="true"></span>
+          <div class="photo polaroid__img" data-src="images/album-5.jpg" data-label="Album 5 (images/album-5.jpg)" data-caption="Hạnh phúc giản đơn từ những điều nhỏ bé"></div>
+          <figcaption class="script">Nụ cười ngày chung đôi</figcaption>
+        </figure>
+
+        <figure class="polaroid polaroid--tall p-tilt-left reveal" data-idx="5">
+          <span class="washi-tape washi-tape--sage" aria-hidden="true"></span>
+          <div class="photo polaroid__img" data-src="images/album-6.jpg" data-label="Album 6 · Khổ dọc (images/album-6.jpg)" data-caption="Từ hôm nay, mình gọi nhau là nhà"></div>
+          <figcaption class="script">Gọi nhau hai tiếng “gia đình”</figcaption>
+        </figure>
+
+        <figure class="polaroid p-tilt-right reveal" data-idx="6">
+          <span class="washi-tape washi-tape--gold" aria-hidden="true"></span>
+          <div class="photo polaroid__img" data-src="images/album-7.jpg" data-label="Album 7 (images/album-7.jpg)" data-caption="Thanh Thuý & Minh Vít — Love never fails"></div>
+          <figcaption class="script">Trọn vẹn một chữ thương</figcaption>
+        </figure>
+      </div>
+
+      <!-- Dải ảnh kỷ niệm chạy ngang tự động (Photo Strip Marquee) -->
+      <div class="photo-strip-wrap reveal" aria-label="Dải ảnh kỷ niệm chạy ngang">
+        <div class="photo-strip" id="photoStrip">
+          <div class="strip-thumb" data-open="0"><div class="photo" data-src="images/album-1.jpg" data-label="Ảnh 01"></div></div>
+          <div class="strip-thumb" data-open="1"><div class="photo" data-src="images/album-2.jpg" data-label="Ảnh 02"></div></div>
+          <div class="strip-thumb" data-open="2"><div class="photo" data-src="images/album-3.jpg" data-label="Ảnh 03"></div></div>
+          <div class="strip-thumb" data-open="3"><div class="photo" data-src="images/album-4.jpg" data-label="Ảnh 04"></div></div>
+          <div class="strip-thumb" data-open="4"><div class="photo" data-src="images/album-5.jpg" data-label="Ảnh 05"></div></div>
+          <div class="strip-thumb" data-open="5"><div class="photo" data-src="images/album-6.jpg" data-label="Ảnh 06"></div></div>
+          <div class="strip-thumb" data-open="6"><div class="photo" data-src="images/album-7.jpg" data-label="Ảnh 07"></div></div>
+          <!-- Bản sao liền mạch cho marquee -->
+          <div class="strip-thumb" data-open="0" aria-hidden="true"><div class="photo" data-src="images/album-1.jpg" data-label="Ảnh 01"></div></div>
+          <div class="strip-thumb" data-open="1" aria-hidden="true"><div class="photo" data-src="images/album-2.jpg" data-label="Ảnh 02"></div></div>
+          <div class="strip-thumb" data-open="2" aria-hidden="true"><div class="photo" data-src="images/album-3.jpg" data-label="Ảnh 03"></div></div>
+          <div class="strip-thumb" data-open="3" aria-hidden="true"><div class="photo" data-src="images/album-4.jpg" data-label="Ảnh 04"></div></div>
+          <div class="strip-thumb" data-open="4" aria-hidden="true"><div class="photo" data-src="images/album-5.jpg" data-label="Ảnh 05"></div></div>
+          <div class="strip-thumb" data-open="5" aria-hidden="true"><div class="photo" data-src="images/album-6.jpg" data-label="Ảnh 06"></div></div>
+          <div class="strip-thumb" data-open="6" aria-hidden="true"><div class="photo" data-src="images/album-7.jpg" data-label="Ảnh 07"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="deckle-divider" aria-hidden="true"></div>
+
+    <!-- ============ 4. TIỆC CƯỚI 11:00 + FLIP CLOCK + LỊCH THÁNG 12 ============ -->
+    <section id="party" class="paper-sheet section">
+      <svg class="sheet-floral sheet-floral--tr" aria-hidden="true"><use href="#botanical-corner" /></svg>
+
+      <div class="section__head reveal">
+        <p class="section__kicker">HẸN GẶP TRONG NGÀY VUI</p>
+        <h2>Thông Tin Tiệc Cưới</h2>
+        <svg class="section-sprig" aria-hidden="true"><use href="#botanical-sprig" /></svg>
+      </div>
+
+      <!-- Khối giờ khai tiệc 11:00 -->
+      <div class="ceremony-card ceremony-card--blush reveal">
+        <span class="washi-tape washi-tape--blush" aria-hidden="true"></span>
+        <p class="ceremony-card__sub">Tiệc rượu thân mật được tổ chức vào lúc</p>
+        <p class="ceremony-card__time">11:00</p>
+        <div class="ceremony-card__date-row">
+          <span>THỨ TƯ</span>
+          <strong>16</strong>
+          <span>THÁNG 12</span>
+        </div>
+        <p class="ceremony-card__year">2 0 2 6</p>
+        <p class="ceremony-card__lunar">(Tức ngày 8 tháng 11 năm Bính Ngọ)</p>
+      </div>
+
+      <!-- Đếm ngược dạng bảng lật số (Flip Clock) -->
+      <div class="countdown-wrap reveal">
+        <p class="countdown__title" id="countdownTitle">Đếm ngược từng khắc đến giờ chung vui</p>
+        <div class="flip-clock" id="countdown">
+          <div class="flip-unit">
+            <div class="flip-card"><span class="flip-card__num" data-unit="d">00</span></div>
+            <span class="flip-unit__lbl">Ngày</span>
+          </div>
+          <div class="flip-unit">
+            <div class="flip-card"><span class="flip-card__num" data-unit="h">00</span></div>
+            <span class="flip-unit__lbl">Giờ</span>
+          </div>
+          <div class="flip-unit">
+            <div class="flip-card"><span class="flip-card__num" data-unit="m">00</span></div>
+            <span class="flip-unit__lbl">Phút</span>
+          </div>
+          <div class="flip-unit">
+            <div class="flip-card"><span class="flip-card__num" data-unit="s">00</span></div>
+            <span class="flip-unit__lbl">Giây</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tờ lịch tháng 12/2026 tối giản có nét bút khoanh trái tim ngày 16 -->
+      <div class="calendar-sheet reveal" id="calendarSheet">
+        <span class="calendar-pin" aria-hidden="true"></span>
+        <p class="calendar-sheet__kicker">SAVE THE DATE</p>
+        <h3 class="calendar-sheet__month">Tháng 12 <span>·</span> 2026</h3>
+        <div class="calendar-grid" id="calendar"></div>
+
+        <div class="calendar-actions">
+          <a class="btn btn--sage" id="gcalBtn" target="_blank" rel="noopener">＋ Google Calendar</a>
+          <button class="btn btn--paper" id="icsBtn" type="button">＋ Lịch iPhone (.ics)</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="deckle-divider" aria-hidden="true"></div>
+
+    <!-- ============ 5. THIỆP HỒI ĐÁP — RSVP POSTCARD ============ -->
+    <section id="rsvp" class="paper-sheet paper-sheet--blush section">
+      <div class="section__head reveal">
+        <p class="section__kicker">RÉPONDEZ S'IL VOUS PLAÎT</p>
+        <h2>Thiệp Hồi Đáp Tham Dự</h2>
+        <svg class="section-sprig" aria-hidden="true"><use href="#botanical-sprig" /></svg>
+        <p class="section__sub">Xin gửi lại vài dòng xác nhận để gia đình chúng mình tiếp đón bạn thật chu đáo nhé.</p>
+      </div>
+
+      <!-- Bưu thiếp hồi đáp có con tem răng cưa -->
+      <form class="postcard reveal" id="rsvpForm" novalidate>
+        <div class="postcard__header">
+          <div>
+            <p class="postcard__eyebrow">WEDDING REPLY CARD</p>
+            <p class="postcard__to">Gửi về: <span>Thanh Thuý &amp; Minh Vít</span></p>
+          </div>
+          <div class="stamp-mini" aria-hidden="true">
+            <span>囍</span>
+            <small>2026</small>
+          </div>
+        </div>
+
+        <label class="ink-field">
+          <span class="ink-field__lbl">Tên của bạn hoặc gia đình *</span>
+          <input type="text" name="name" id="rsvpName" placeholder="Ví dụ: Anh Nam &amp; Chị Lan..." required />
+        </label>
+
+        <fieldset class="ink-fieldset">
+          <legend class="ink-field__lbl">Bạn sẽ đến chung vui cùng chúng mình chứ? *</legend>
+          <div class="pill-choices">
+            <label class="pill-choice">
+              <input type="radio" name="attend" value="yes" required />
+              <span><b>Tôi sẽ đến 🥂</b><small>Hẹn gặp ngày 16.12</small></span>
+            </label>
+            <label class="pill-choice">
+              <input type="radio" name="attend" value="no" />
+              <span><b>Rất tiếc, tôi bận mất rồi</b><small>Gửi lời chúc từ xa</small></span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="rsvp-extra" id="rsvpMore">
+          <div class="rsvp-extra__row">
+            <label class="ink-field">
+              <span class="ink-field__lbl">Số người đi cùng (kể cả bạn)</span>
+              <div class="stepper">
+                <button type="button" data-step="-1" aria-label="Giảm số người">−</button>
+                <input type="number" name="guests" id="rsvpGuests" value="1" min="1" max="10" readonly />
+                <button type="button" data-step="1" aria-label="Tăng số người">+</button>
+              </div>
+            </label>
+
+            <fieldset class="ink-fieldset">
+              <legend class="ink-field__lbl">Buổi tham dự</legend>
+              <div class="check-pills">
+                <label class="check-pill">
+                  <input type="checkbox" name="events" value="le" />
+                  <span>Lễ Vu Quy 09:30</span>
+                </label>
+                <label class="check-pill">
+                  <input type="checkbox" name="events" value="tiec" checked />
+                  <span>Tiệc Cưới 11:00</span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+
+        <button class="btn btn--wax btn--full" type="submit" id="rsvpSubmit">
+          <span class="btn__seal">囍</span> Gửi Thiệp Hồi Đáp
+        </button>
+
+        <div class="rsvp-stamp-done" id="rsvpDone" hidden></div>
+      </form>
+    </section>
+
+    <div class="deckle-divider" aria-hidden="true"></div>
+
+    <!-- ============ 6. ĐỊA ĐIỂM TỔ CHỨC & BẢN ĐỒ ============ -->
+    <section id="venue" class="paper-sheet section">
+      <svg class="sheet-floral sheet-floral--bl" aria-hidden="true"><use href="#botanical-corner" /></svg>
+
+      <div class="section__head reveal">
+        <p class="section__kicker">CHỈ DẪN ĐƯỜNG ĐI</p>
+        <h2>Địa Điểm Tổ Chức</h2>
+        <svg class="section-sprig" aria-hidden="true"><use href="#botanical-sprig" /></svg>
+      </div>
+
+      <div class="venue-card reveal">
+        <div class="venue-card__top">
+          <div class="venue-illo" aria-hidden="true">
+            <svg viewBox="0 0 64 64">
+              <circle cx="32" cy="32" r="28" fill="#F4E6E0" />
+              <path d="M32 14 C23 14 16 20.8 16 29.2 C16 40.5 32 52 32 52 C32 52 48 40.5 48 29.2 C48 20.8 41 14 32 14 Z" fill="#8FA58A" opacity="0.88" />
+              <circle cx="32" cy="28.5" r="6.5" fill="#FBF8F3" />
+            </svg>
+          </div>
+          <div class="venue-card__meta">
+            <span class="venue-card__badge">TƯ GIA NHÀ GÁI</span>
+            <h3>Tư Gia Nhà Gái</h3>
+            <p id="venueAddr">Thôn 9, xã Chư Krey, Gia Lai</p>
+          </div>
+        </div>
+
+        <div class="venue-card__map">
+          <iframe
+            title="Bản đồ địa điểm cưới Thanh Thuý & Minh Vít"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=13.8639785,108.4807017&amp;z=15&amp;output=embed"></iframe>
+        </div>
+
+        <div class="venue-card__actions">
+          <a class="btn btn--forest" target="_blank" rel="noopener"
+             href="https://www.google.com/maps/dir/?api=1&amp;destination=13.8639785,108.4807017">➤ Chỉ đường Google Maps</a>
+          <button class="btn btn--paper" type="button" data-copy="Thôn 9, xã Chư Krey, Gia Lai">Sao chép địa chỉ</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="deckle-divider" aria-hidden="true"></div>
+
+    <!-- ============ 7. SỔ LƯU BÚT — NHỮNG MẢNH GIẤY CHÚC PHÚC ============ -->
+    <section id="wishes" class="paper-sheet paper-sheet--tinted section">
+      <svg class="sheet-floral sheet-floral--tr" aria-hidden="true"><use href="#botanical-corner" /></svg>
+
+      <div class="section__head reveal">
+        <p class="section__kicker">GỬI ĐÔI DÒNG LƯU NIỆM</p>
+        <h2>Sổ Lưu Bút Yêu Thương</h2>
+        <svg class="section-sprig" aria-hidden="true"><use href="#botanical-sprig" /></svg>
+        <p class="section__sub">Viết đôi lời nhắn nhủ lên mảnh giấy nhỏ gửi tặng cô dâu &amp; chú rể</p>
+      </div>
+
+      <form class="letter-pad reveal" id="wishForm" novalidate>
+        <span class="washi-tape washi-tape--sage" aria-hidden="true"></span>
+        <label class="ink-field">
+          <span class="ink-field__lbl">Người gửi lời chúc *</span>
+          <input type="text" id="wishName" placeholder="Nhập tên của bạn..." maxlength="40" required />
+        </label>
+
+        <div class="ink-field">
+          <div class="ink-field__head">
+            <span class="ink-field__lbl">Đôi dòng nhắn gửi *</span>
+            <button type="button" class="magic-wand" id="magicBtn" title="Gợi ý lời chúc hay">🪄 Gợi ý lời chúc</button>
+          </div>
+          <textarea id="wishText" rows="3" placeholder="Viết lời chúc tốt đẹp gửi tới Thanh Thuý &amp; Minh Vít..." maxlength="300" required></textarea>
+        </div>
+
+        <button class="btn btn--forest btn--full" type="submit">Đính Lời Chúc Lên Sổ Lưu Bút</button>
+      </form>
+
+      <!-- Dải thẻ giấy note chạy ngang tự động + thả tim -->
+      <div class="notes-marquee" id="wishWall">
+        <div class="notes-marquee__track" id="wishTrack"></div>
+      </div>
+      <p class="notes-empty" id="wishEmpty">Trang lưu bút đang chờ nét chữ đầu tiên của bạn ♡</p>
+    </section>
+
+    <div class="deckle-divider" aria-hidden="true"></div>
+
+    <!-- ============ 8. HỘP QUÀ MỪNG — PHONG BÌ HỶ TÀI KHOẢN BIDV ============ -->
+    <section id="gift" class="paper-sheet section center">
+      <svg class="sheet-floral sheet-floral--tl" aria-hidden="true"><use href="#botanical-corner" /></svg>
+
+      <div class="section__head reveal">
+        <p class="section__kicker">GỬI TRAO TẤM LÒNG</p>
+        <h2>Phong Bì Mừng Cưới</h2>
+        <svg class="section-sprig" aria-hidden="true"><use href="#botanical-sprig" /></svg>
+        <p class="section__sub">Nếu ở xa chưa thể về chung vui, bạn có thể gửi chút quà mừng hạnh phúc qua chiếc phong bì nhỏ này</p>
+      </div>
+
+      <button class="gift-envelopes reveal" id="giftBtn" type="button" aria-label="Chạm để mở phong bì mừng cưới QR">
+        <span class="gift-env-card gift-env-card--sage">
+          <i class="gift-env-card__flap"></i>
+          <b class="gift-env-card__seal">囍</b>
+        </span>
+        <span class="gift-env-card gift-env-card--blush">
+          <i class="gift-env-card__flap"></i>
+          <b class="gift-env-card__seal">囍</b>
+        </span>
+        <span class="sparkle s1">✦</span>
+        <span class="sparkle s2">✦</span>
+        <span class="sparkle s3">✦</span>
+      </button>
+      <p class="gift-hint">Chạm vào phong bì để mở mã QR</p>
+    </section>
+
+    <div class="deckle-divider" aria-hidden="true"></div>
+
+    <!-- ============ 9. TÁI BÚT & LỜI CẢM ƠN (POSTSCRIPT) ============ -->
+    <section class="paper-sheet thanks-sheet" id="thanks">
+      <svg class="sheet-floral sheet-floral--tl" aria-hidden="true"><use href="#botanical-corner" /></svg>
+      <svg class="sheet-floral sheet-floral--br" aria-hidden="true"><use href="#botanical-corner" /></svg>
+
+      <div class="thanks-frame reveal">
+        <div class="thanks-frame__arch">
+          <div class="photo thanks__photo" data-src="images/thank-you.jpg" data-label="Ảnh Lời Cảm Ơn cuối thư (images/thank-you.jpg)"></div>
+          <div class="thanks__tint"></div>
+        </div>
+      </div>
+
+      <div class="thanks-ps reveal">
+        <p class="thanks-ps__label">Tái bút (P.S.)</p>
+        <h2 class="thanks-ps__title script">Thank You</h2>
+        <p class="thanks-ps__quote">
+          “Sự hiện diện của quý khách là niềm vinh hạnh của gia đình chúng tôi!”
+        </p>
+        <p class="thanks-ps__closing">Thương mến và hẹn gặp lại trong ngày vui,</p>
+        <p class="thanks-ps__sign script">Thanh Thuý &amp; Minh Vít</p>
+        <div class="thanks-ps__wax" aria-hidden="true"><span>囍</span></div>
+      </div>
+
+      <footer class="letter-footer">
+        <span>Cánh thư tay · Thanh Thuý &amp; Minh Vít</span>
+        <i>·</i>
+        <span>16 . 12 . 2026</span>
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- ============ NÚT NHẠC NỔI (ĐĨA THAN XOAY + HIỆN TÊN BÀI HÁT KHI CHẠM) ============ -->
+  <div class="music-dock" id="musicDock" hidden>
+    <span class="music-dock__label" id="musicLabel">♪ Giai điệu ngày cưới</span>
+    <button class="vinyl-btn" id="musicBtn" type="button" aria-label="Bật hoặc tắt nhạc nền">
+      <span class="vinyl-btn__disc">
+        <span class="vinyl-btn__grooves"></span>
+        <span class="vinyl-btn__center">囍</span>
+      </span>
+      <span class="vinyl-btn__note" aria-hidden="true">♪</span>
+    </button>
+  </div>
+  <audio id="bgm" src="music/nhac-nen.mp3" loop preload="none"></audio>
+
+  <!-- ============ LIGHTBOX XEM ẢNH TOÀN MÀN HÌNH ============ -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+    <button class="lightbox__close" type="button" data-close aria-label="Đóng">×</button>
+    <button class="lightbox__nav prev" id="lbPrev" type="button" aria-label="Ảnh trước">‹</button>
+    <div class="lightbox__stage" id="lbStage"></div>
+    <button class="lightbox__nav next" id="lbNext" type="button" aria-label="Ảnh tiếp theo">›</button>
+    <div class="lightbox__meta">
+      <p class="lightbox__caption script" id="lbCaption"></p>
+      <p class="lightbox__count" id="lbCount"></p>
+    </div>
+  </div>
+
+  <!-- ============ MODAL PHONG BÌ QUÀ MỪNG QR ============ -->
+  <div class="modal" id="giftModal" hidden role="dialog" aria-modal="true" aria-label="Hộp quà mừng cưới">
+    <div class="modal__letter">
+      <button class="modal__close" type="button" data-close aria-label="Đóng">×</button>
+      <p class="section__kicker">WEDDING GIFT</p>
+      <h3 class="modal__title">Hộp Quà Mừng Hạnh Phúc</h3>
+      <svg class="section-sprig" aria-hidden="true"><use href="#botanical-sprig" /></svg>
+
+      <div class="tabs" role="tablist">
+        <button class="tab is-active" type="button" data-tab="bride" role="tab" aria-selected="true">Cô Dâu</button>
+        <button class="tab" type="button" data-tab="groom" role="tab" aria-selected="false">Chú Rể</button>
+      </div>
+
+      <!-- Tab Cô Dâu — QR BIDV -->
+      <div class="tabpane is-active" data-pane="bride">
+        <div class="qr-frame">
+          <div class="photo qr-photo" data-src="images/qr-co-dau.jpg" data-label="Mã QR BIDV Cô Dâu (images/qr-co-dau.jpg)"></div>
+        </div>
+        <dl class="bank-sheet">
+          <div><dt>Ngân hàng</dt><dd>BIDV</dd></div>
+          <div><dt>Số tài khoản</dt><dd>8887541621</dd></div>
+          <div><dt>Chủ tài khoản</dt><dd>Nguyễn Thị Thanh Thuý</dd></div>
+        </dl>
+        <div class="modal__actions">
+          <button class="btn btn--forest" type="button" data-copy="8887541621">Sao chép STK</button>
+          <a class="btn btn--paper" href="images/qr-co-dau.jpg" download="QR-ThanhThuy-BIDV.jpg">Lưu QR</a>
+        </div>
+      </div>
+
+      <!-- Tab Chú Rể -->
+      <div class="tabpane" data-pane="groom">
+        <div class="qr-frame">
+          <div class="photo qr-photo" data-src="images/qr-chu-re.jpg" data-label="Mã QR Chú Rể (images/qr-chu-re.jpg)"></div>
+        </div>
+        <dl class="bank-sheet">
+          <div><dt>Ngân hàng</dt><dd>(đang cập nhật)</dd></div>
+          <div><dt>Số tài khoản</dt><dd>(đang cập nhật)</dd></div>
+          <div><dt>Chủ tài khoản</dt><dd>Nguyễn Minh Vít</dd></div>
+        </dl>
+        <div class="modal__actions">
+          <button class="btn btn--forest" type="button" data-copy="">Sao chép STK</button>
+          <a class="btn btn--paper" href="images/qr-chu-re.jpg" download="QR-MinhVit.jpg">Lưu QR</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast thông báo & Canvas pháo giấy -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
